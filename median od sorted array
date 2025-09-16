@@ -1,0 +1,15 @@
+raga = [3, 2, 4]
+suba = [1, 5, 6]
+
+new = raga + suba   # merge lists
+new.sort()
+print(new)
+
+n = len(new)
+
+if n % 2 == 1:  # odd length
+    calc = new[n // 2]
+else:           # even length
+    calc = (new[n // 2 - 1] + new[n // 2]) / 2.0
+
+print("The median is:", calc)
